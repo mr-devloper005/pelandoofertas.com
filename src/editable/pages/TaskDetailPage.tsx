@@ -136,7 +136,6 @@ function ArticleDetail({ post, related, comments }: { post: SitePost; related: S
         <BackLink task="article" />
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <span className="rounded-full bg-[var(--slot4-accent-soft)] px-4 py-2 text-[11px] font-black uppercase tracking-[0.24em]">{categoryOf(post, 'Article')}</span>
-          {post.publishedAt ? <span className="text-xs font-black uppercase tracking-[0.2em] text-black/50">{new Date(post.publishedAt).toLocaleDateString()}</span> : null}
         </div>
         <h1 className="mt-4 max-w-4xl font-serif text-5xl leading-[0.92] tracking-[-0.06em] sm:text-6xl">{post.title}</h1>
         {images[0] ? <img src={images[0]} alt="" className="mt-8 max-h-[620px] w-full rounded-[1.8rem] object-cover" /> : null}
